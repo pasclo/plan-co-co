@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:55:38.430Z",
+ "updatedAt": "2026-12-07T17:00:25.682Z",
  "postalCode": "08024",
  "warehouse": "bcn1",
  "products": {
@@ -15,7 +15,7 @@
     {
      "id": "69166",
      "name": "Patatas · Malla",
-     "price": 4.65,
+     "price": 4.2,
      "size": 3000,
      "url": "https://tienda.mercadona.es/product/69166/patatas-malla",
      "thumb": "https://prod-mercadona.imgix.net/images/9a13af8fac3aa3f71d6b8098d7e9b176.jpeg?fit=crop&h=300&w=300",
@@ -33,7 +33,7 @@
     {
      "id": "69099",
      "name": "Patatas · Malla",
-     "price": 5.3,
+     "price": 4.3,
      "size": 5000,
      "url": "https://tienda.mercadona.es/product/69099/patatas-malla",
      "thumb": "https://prod-mercadona.imgix.net/images/a66b8d4177a91f7f219903267291e071.jpeg?fit=crop&h=300&w=300",
@@ -147,7 +147,7 @@
     {
      "id": "69975",
      "name": "Tomates pera",
-     "price": 2.62,
+     "price": 2.39,
      "size": 1140,
      "url": "https://tienda.mercadona.es/product/69975/tomates-pera-bandeja",
      "thumb": "https://prod-mercadona.imgix.net/images/40027e42b9ec9f0693e8f6eb09e1e213.jpeg?fit=crop&h=300&w=300",
@@ -156,8 +156,8 @@
     {
      "id": "69487",
      "name": "Rama de Tomates · Granel",
-     "price": 1.76,
-     "size": 650,
+     "price": 1.53,
+     "size": 590,
      "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel",
      "thumb": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
@@ -172,21 +172,21 @@
      "category": "Verdura > Tomate"
     },
     {
-     "id": "69444",
-     "name": "Tomate rosa · Pieza",
-     "price": 1.6,
-     "size": 470,
-     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
-     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
-     "category": "Verdura > Tomate"
-    },
-    {
      "id": "69967",
      "name": "Tomate de ramillete de Mallorca · Bandeja",
-     "price": 3.96,
+     "price": 2.95,
      "size": 720,
      "url": "https://tienda.mercadona.es/product/69967/tomate-ramillete-mallorca-bandeja",
      "thumb": "https://prod-mercadona.imgix.net/images/bfdd8dde8a56bb2cec63fed82e68f619.jpeg?fit=crop&h=300&w=300",
+     "category": "Verdura > Tomate"
+    },
+    {
+     "id": "69444",
+     "name": "Tomate rosa · Pieza",
+     "price": 1.43,
+     "size": 420,
+     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
+     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
     }
    ]
@@ -194,8 +194,8 @@
   "calabacin": {
    "id": "69338",
    "name": "Calabacín verde · Pieza",
-   "price": 0.72,
-   "size": 380,
+   "price": 0.78,
+   "size": 410,
    "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/ebbfb6a904fe02ba5a88b02f2be911fd.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -204,8 +204,8 @@
   "pimiento_rojo": {
    "id": "69310",
    "name": "Pimiento rojo · Pieza",
-   "price": 0.96,
-   "size": 330,
+   "price": 0.99,
+   "size": 340,
    "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/6a280610f9bfadf9b78b2197c21acfae.jpeg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -367,8 +367,8 @@
   "brocoli": {
    "id": "69580",
    "name": "Brócoli · Pieza",
-   "price": 1.46,
-   "size": 540,
+   "price": 1.38,
+   "size": 510,
    "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/2ef72b37fe1021e9ff4ea8f46f9204f8.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -437,7 +437,7 @@
   "limon": {
    "id": "3236",
    "name": "Limones · Malla",
-   "price": 2.2,
+   "price": 1.9,
    "size": 6,
    "url": "https://tienda.mercadona.es/product/3236/limones-malla",
    "thumb": "https://prod-mercadona.imgix.net/images/1d482fa781e179d28c83a714efe1beaa.jpeg?fit=crop&h=300&w=300",
@@ -446,7 +446,7 @@
     {
      "id": "3210",
      "name": "Limón · Pieza",
-     "price": 0.53,
+     "price": 0.48,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3210/limon-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dde3a9f03e3b8abc1ebf690a29c9631d.jpg?fit=crop&h=300&w=300",
@@ -455,7 +455,7 @@
     {
      "id": "3172",
      "name": "Pera Limonera · Pieza",
-     "price": 0.64,
+     "price": 0.56,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300",
@@ -486,8 +486,8 @@
   "berenjena": {
    "id": "69326",
    "name": "Berenjena · Pieza",
-   "price": 0.79,
-   "size": 360,
+   "price": 0.59,
+   "size": 390,
    "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/cbd784174d4dfee4fedee9f32d3ad0ab.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -851,22 +851,13 @@
   },
   "bacalao": {
    "id": "62050",
-   "name": "Lomo de bacalao MareDeus ultracongelado · Paquete",
+   "name": "Lomo de bacalao Hacendado ultracongelado · Paquete",
    "price": 9.22,
    "size": 384,
    "url": "https://tienda.mercadona.es/product/62050/lomo-bacalao-maredeus-ultracongelado-punto-sal-paquete",
    "thumb": "https://prod-mercadona.imgix.net/images/aa68741e624d6f99903465294f3de2aa.jpg?fit=crop&h=300&w=300",
    "category": "Pescado congelado > Pescado congelado",
    "alternatives": [
-    {
-     "id": "87211",
-     "name": "Bacalao al punto de sal descongelado · Bandeja",
-     "price": 9.5,
-     "size": 450,
-     "url": "https://tienda.mercadona.es/product/87211/bacalao-punto-sal-descongelado-con-agua-anadida-bandeja",
-     "thumb": "https://prod-mercadona.imgix.net/images/ca53c73b6afd0d72635caaec9e3e3420.jpeg?fit=crop&h=300&w=300",
-     "category": "Pescado fresco > Otros"
-    },
     {
      "id": "26995",
      "name": "Migas de bacalao desaladas Hacendado · Bandeja",
@@ -911,7 +902,7 @@
      "price": 4.1,
      "size": 240,
      "url": "https://tienda.mercadona.es/product/59280/jamon-serrano-jamcal-medias-lonchas-pack-2",
-     "thumb": "https://prod-mercadona.imgix.net/images/cc030e4d7c42d8a7279a5498854ba6b1.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/043bb5c5143c61c455f65a13e35a4a96.jpg?fit=crop&h=300&w=300",
      "category": "Jamón serrano > Jamón serrano"
     },
     {
@@ -1094,7 +1085,7 @@
     {
      "id": "18161",
      "name": "Mini salchichas Bacon Cheese Hacendado con queso envueltas en bacón · Paquete",
-     "price": 2.5,
+     "price": 2.2,
      "size": 250,
      "url": "https://tienda.mercadona.es/product/18161/mini-salchichas-bacon-cheese-hacendado-con-queso-envueltas-bacon-paquete",
      "thumb": "https://prod-mercadona.imgix.net/images/a4511d3015788f96d899ff178093ab79.jpg?fit=crop&h=300&w=300",
@@ -2145,7 +2136,7 @@
   "caldo_pollo": {
    "id": "7313",
    "name": "Caldo de pollo Hacendado · Brik",
-   "price": 0.75,
+   "price": 0.7,
    "size": 1000,
    "url": "https://tienda.mercadona.es/product/7313/caldo-pollo-hacendado-brick",
    "thumb": "https://prod-mercadona.imgix.net/images/6c57497fe4619d585d742041fcc9436e.jpg?fit=crop&h=300&w=300",
@@ -2158,15 +2149,6 @@
      "size": 1000,
      "url": "https://tienda.mercadona.es/product/7024/caldo-pollo-casero-gallina-blanca-brick",
      "thumb": "https://prod-mercadona.imgix.net/images/fe86551e6df09f72b72bcc5c0e68c5d1.jpeg?fit=crop&h=300&w=300",
-     "category": "Sopa y caldo > Caldo líquido"
-    },
-    {
-     "id": "7031",
-     "name": "Caldo de pollo Hacendado bajo en sal · Brik",
-     "price": 1.2,
-     "size": 1000,
-     "url": "https://tienda.mercadona.es/product/7031/caldo-pollo-hacendado-bajo-sal-brick",
-     "thumb": "https://prod-mercadona.imgix.net/images/42add0a8d4db36dfc601f6150309664c.jpg?fit=crop&h=300&w=300",
      "category": "Sopa y caldo > Caldo líquido"
     },
     {
