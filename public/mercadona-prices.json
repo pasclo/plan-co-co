@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:00:25.682Z",
+ "updatedAt": "2026-12-14T22:39:37.180Z",
  "postalCode": "08024",
  "warehouse": "bcn1",
  "products": {
@@ -156,10 +156,19 @@
     {
      "id": "69487",
      "name": "Rama de Tomates · Granel",
-     "price": 1.53,
-     "size": 590,
+     "price": 1.77,
+     "size": 680,
      "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel",
      "thumb": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300",
+     "category": "Verdura > Tomate"
+    },
+    {
+     "id": "69444",
+     "name": "Tomate rosa · Pieza",
+     "price": 1.77,
+     "size": 520,
+     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
+     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
     },
     {
@@ -179,23 +188,14 @@
      "url": "https://tienda.mercadona.es/product/69967/tomate-ramillete-mallorca-bandeja",
      "thumb": "https://prod-mercadona.imgix.net/images/bfdd8dde8a56bb2cec63fed82e68f619.jpeg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
-    },
-    {
-     "id": "69444",
-     "name": "Tomate rosa · Pieza",
-     "price": 1.43,
-     "size": 420,
-     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
-     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
-     "category": "Verdura > Tomate"
     }
    ]
   },
   "calabacin": {
    "id": "69338",
    "name": "Calabacín verde · Pieza",
-   "price": 0.78,
-   "size": 410,
+   "price": 0.74,
+   "size": 390,
    "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/ebbfb6a904fe02ba5a88b02f2be911fd.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -204,8 +204,8 @@
   "pimiento_rojo": {
    "id": "69310",
    "name": "Pimiento rojo · Pieza",
-   "price": 0.99,
-   "size": 340,
+   "price": 0.93,
+   "size": 320,
    "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/6a280610f9bfadf9b78b2197c21acfae.jpeg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -214,8 +214,8 @@
   "pimiento_verde": {
    "id": "69320",
    "name": "Pimiento verde freír · Pieza",
-   "price": 0.28,
-   "size": 110,
+   "price": 0.35,
+   "size": 140,
    "url": "https://tienda.mercadona.es/product/69320/pimiento-verde-freir-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/ace6cddb107859b9d019cdd773ffda00.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -367,8 +367,8 @@
   "brocoli": {
    "id": "69580",
    "name": "Brócoli · Pieza",
-   "price": 1.38,
-   "size": 510,
+   "price": 1.19,
+   "size": 440,
    "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/2ef72b37fe1021e9ff4ea8f46f9204f8.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -417,7 +417,7 @@
   "aguacate": {
    "id": "3830",
    "name": "Aguacate · Pieza",
-   "price": 1.06,
+   "price": 1.18,
    "size": 1,
    "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/b1dee7e254871996d81c69a656fa4304.jpg?fit=crop&h=300&w=300",
@@ -446,7 +446,7 @@
     {
      "id": "3210",
      "name": "Limón · Pieza",
-     "price": 0.48,
+     "price": 0.53,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3210/limon-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dde3a9f03e3b8abc1ebf690a29c9631d.jpg?fit=crop&h=300&w=300",
@@ -455,7 +455,7 @@
     {
      "id": "3172",
      "name": "Pera Limonera · Pieza",
-     "price": 0.56,
+     "price": 0.5,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300",
@@ -486,8 +486,8 @@
   "berenjena": {
    "id": "69326",
    "name": "Berenjena · Pieza",
-   "price": 0.59,
-   "size": 390,
+   "price": 0.75,
+   "size": 340,
    "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/cbd784174d4dfee4fedee9f32d3ad0ab.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -623,7 +623,17 @@
    "url": "https://tienda.mercadona.es/product/14483/churrasco-ternera-barbacoa-plancha-paquete",
    "thumb": "https://prod-mercadona.imgix.net/images/7dcb4f33e2c8f8941dba88a5b76782dd.jpg?fit=crop&h=300&w=300",
    "category": "Vacuno > Vacuno",
-   "alternatives": []
+   "alternatives": [
+    {
+     "id": "60101",
+     "name": "Carrillada de ternera guisada en salsa de vino tinto Listo para Comer con cebolla confitada y patatas panaderas · Caja",
+     "price": 20,
+     "size": 765,
+     "url": "https://tienda.mercadona.es/product/60101/carrillada-vacuno-guisada-listo-comer-con-salsa-vino-tinto-pure-patata-trufado-1-2-personas",
+     "thumb": "https://prod-mercadona.imgix.net/images/6ca9b1dacf650bf2cd12fdbe86e2ddbb.jpg?fit=crop&h=300&w=300",
+     "category": "Vacuno > Vacuno"
+    }
+   ]
   },
   "lomo_cerdo": {
    "id": "2715",
@@ -1174,7 +1184,7 @@
      "price": 1.75,
      "size": 200,
      "url": "https://tienda.mercadona.es/product/21581/queso-rallado-4-quesos-hacendado-paquete",
-     "thumb": "https://prod-mercadona.imgix.net/images/d0e10cef72da47c361a5c8a41760b4a2.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/9bdb83693cb107ef8e90da30dea2e26e.jpg?fit=crop&h=300&w=300",
      "category": "Queso lonchas, rallado y en porciones > Queso rallado"
     },
     {
@@ -1877,7 +1887,7 @@
     {
      "id": "8645",
      "name": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
-     "price": 3.45,
+     "price": 4.1,
      "size": 180,
      "url": "https://tienda.mercadona.es/product/8645/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-pack-3",
      "thumb": "https://prod-mercadona.imgix.net/images/7b16a9e40a1acc0213f397e27b6201a4.jpg?fit=crop&h=300&w=300",
