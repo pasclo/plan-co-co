@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T22:39:37.180Z",
+ "updatedAt": "2026-12-21T12:59:35.596Z",
  "postalCode": "08024",
  "warehouse": "bcn1",
  "products": {
@@ -31,6 +31,15 @@
      "category": "Verdura > Patata"
     },
     {
+     "id": "69386",
+     "name": "Patatas guarnición · Malla",
+     "price": 2.55,
+     "size": 1000,
+     "url": "https://tienda.mercadona.es/product/69386/patatas-guarnicion-malla",
+     "thumb": "https://prod-mercadona.imgix.net/images/df2dd24063ff1787bf0e643da4f9e9ed.jpg?fit=crop&h=300&w=300",
+     "category": "Verdura > Patata"
+    },
+    {
      "id": "69099",
      "name": "Patatas · Malla",
      "price": 4.3,
@@ -47,22 +56,13 @@
      "url": "https://tienda.mercadona.es/product/69484/patata-microondas-paquete",
      "thumb": "https://prod-mercadona.imgix.net/images/7e5af136d661fc6a8de8764b9d8859f4.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Verduras al vapor"
-    },
-    {
-     "id": "69066",
-     "name": "Patata · Pieza",
-     "price": 0.4,
-     "size": 210,
-     "url": "https://tienda.mercadona.es/product/69066/patata-pieza",
-     "thumb": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300",
-     "category": "Verdura > Patata"
     }
    ]
   },
   "cebolla": {
    "id": "69089",
    "name": "Cebollas · Malla",
-   "price": 1.5,
+   "price": 1.4,
    "size": 1000,
    "url": "https://tienda.mercadona.es/product/69089/cebollas-malla",
    "thumb": "https://prod-mercadona.imgix.net/images/d950590e426dca5e9531e1ff2809edb4.jpeg?fit=crop&h=300&w=300",
@@ -89,7 +89,7 @@
     {
      "id": "69079",
      "name": "Cebollas · Malla",
-     "price": 3,
+     "price": 2.8,
      "size": 2000,
      "url": "https://tienda.mercadona.es/product/69079/cebollas-malla",
      "thumb": "https://prod-mercadona.imgix.net/images/c8d94c6563bfadc845df944fe483bfca.jpg?fit=crop&h=300&w=300",
@@ -109,7 +109,7 @@
   "ajo": {
    "id": "69297",
    "name": "Ajos morados · Malla",
-   "price": 1.85,
+   "price": 1.7,
    "size": 250,
    "url": "https://tienda.mercadona.es/product/69297/ajos-morados-malla",
    "thumb": "https://prod-mercadona.imgix.net/images/3e754d795d63e6a75070fb672c24d773.jpg?fit=crop&h=300&w=300",
@@ -138,7 +138,7 @@
   "tomate": {
    "id": "69976",
    "name": "Tomates negros",
-   "price": 2.6,
+   "price": 2.2,
    "size": 1000,
    "url": "https://tienda.mercadona.es/product/69976/tomates-kumato-negro-bandeja",
    "thumb": "https://prod-mercadona.imgix.net/images/9dcdcd3905a23003d0033161674abf16.jpg?fit=crop&h=300&w=300",
@@ -156,8 +156,8 @@
     {
      "id": "69487",
      "name": "Rama de Tomates · Granel",
-     "price": 1.77,
-     "size": 680,
+     "price": 1.72,
+     "size": 660,
      "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel",
      "thumb": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
@@ -165,8 +165,8 @@
     {
      "id": "69444",
      "name": "Tomate rosa · Pieza",
-     "price": 1.77,
-     "size": 520,
+     "price": 1.87,
+     "size": 550,
      "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
@@ -183,7 +183,7 @@
     {
      "id": "69967",
      "name": "Tomate de ramillete de Mallorca · Bandeja",
-     "price": 2.95,
+     "price": 3.96,
      "size": 720,
      "url": "https://tienda.mercadona.es/product/69967/tomate-ramillete-mallorca-bandeja",
      "thumb": "https://prod-mercadona.imgix.net/images/bfdd8dde8a56bb2cec63fed82e68f619.jpeg?fit=crop&h=300&w=300",
@@ -194,8 +194,8 @@
   "calabacin": {
    "id": "69338",
    "name": "Calabacín verde · Pieza",
-   "price": 0.74,
-   "size": 390,
+   "price": 0.76,
+   "size": 400,
    "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/ebbfb6a904fe02ba5a88b02f2be911fd.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -204,8 +204,8 @@
   "pimiento_rojo": {
    "id": "69310",
    "name": "Pimiento rojo · Pieza",
-   "price": 0.93,
-   "size": 320,
+   "price": 1.02,
+   "size": 350,
    "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/6a280610f9bfadf9b78b2197c21acfae.jpeg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -367,8 +367,8 @@
   "brocoli": {
    "id": "69580",
    "name": "Brócoli · Pieza",
-   "price": 1.19,
-   "size": 440,
+   "price": 1.27,
+   "size": 470,
    "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/2ef72b37fe1021e9ff4ea8f46f9204f8.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -417,7 +417,7 @@
   "aguacate": {
    "id": "3830",
    "name": "Aguacate · Pieza",
-   "price": 1.18,
+   "price": 1.12,
    "size": 1,
    "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/b1dee7e254871996d81c69a656fa4304.jpg?fit=crop&h=300&w=300",
@@ -446,7 +446,7 @@
     {
      "id": "3210",
      "name": "Limón · Pieza",
-     "price": 0.53,
+     "price": 0.5,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3210/limon-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dde3a9f03e3b8abc1ebf690a29c9631d.jpg?fit=crop&h=300&w=300",
@@ -466,7 +466,7 @@
   "pepino": {
    "id": "69584",
    "name": "Pepino · Pieza",
-   "price": 0.35,
+   "price": 0.33,
    "size": 1,
    "url": "https://tienda.mercadona.es/product/69584/pepino-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/a1e854648225054f10d2bac80ca7ca98.jpg?fit=crop&h=300&w=300",
@@ -486,8 +486,8 @@
   "berenjena": {
    "id": "69326",
    "name": "Berenjena · Pieza",
-   "price": 0.75,
-   "size": 340,
+   "price": 0.86,
+   "size": 390,
    "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/cbd784174d4dfee4fedee9f32d3ad0ab.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -1344,7 +1344,7 @@
      "price": 1.05,
      "size": 450,
      "url": "https://tienda.mercadona.es/product/82322/pan-molde-blanco-sin-corteza-hacendado-paquete",
-     "thumb": "https://prod-mercadona.imgix.net/images/7931704a16106081eb2e0d81c340306c.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/c4b806360523cc7ac61cabf30730804f.jpg?fit=crop&h=300&w=300",
      "category": "Pan de molde y otras especialidades > Pan de molde"
     },
     {
@@ -1576,7 +1576,7 @@
     {
      "id": "10619",
      "name": "Leche entera Llet Nostra · Brik",
-     "price": 1.29,
+     "price": 1.35,
      "size": 1000,
      "url": "https://tienda.mercadona.es/product/10619/leche-entera-llet-nostra-brick",
      "thumb": "https://prod-mercadona.imgix.net/images/2c094c3539fcfe81dcc99674cc9c7f8f.jpg?fit=crop&h=300&w=300",
@@ -1634,7 +1634,7 @@
   "mantequilla": {
    "id": "20722",
    "name": "Mantequilla con sal Hacendado · Pastilla",
-   "price": 2.05,
+   "price": 1.95,
    "size": 250,
    "url": "https://tienda.mercadona.es/product/20722/mantequilla-con-sal-hacendado-pastilla",
    "thumb": "https://prod-mercadona.imgix.net/images/4c4ad20a9ebac8f92af9581840223d6f.jpg?fit=crop&h=300&w=300",
@@ -1661,7 +1661,7 @@
     {
      "id": "20716",
      "name": "Mantequilla sin sal añadida Hacendado · Pastilla",
-     "price": 2.05,
+     "price": 1.95,
      "size": 250,
      "url": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla",
      "thumb": "https://prod-mercadona.imgix.net/images/48232d267bc61b1c1f2d4c7a192fa37f.jpg?fit=crop&h=300&w=300",
@@ -2129,7 +2129,7 @@
      "price": 1.55,
      "size": 111,
      "url": "https://tienda.mercadona.es/product/18071/atun-claro-aceite-oliva-hacendado-lata",
-     "thumb": "https://prod-mercadona.imgix.net/images/ff946d98e9578c45513cbf77bbf4127d.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/dd2cb476da32dfaf081c2034d68df433.jpg?fit=crop&h=300&w=300",
      "category": "Atún y otras conservas de pescado > Atún"
     },
     {
@@ -2235,7 +2235,7 @@
      "price": 3.8,
      "size": 1000,
      "url": "https://tienda.mercadona.es/product/4749/aceite-oliva-virgen-hacendado-botella",
-     "thumb": "https://prod-mercadona.imgix.net/images/a6b5607809fdd257ffd5e778791bdc6a.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/4a689abb3def50755ed6c3699ca5179e.jpg?fit=crop&h=300&w=300",
      "category": "Aceite, vinagre y sal > Aceite de oliva"
     },
     {
@@ -2244,7 +2244,7 @@
      "price": 4,
      "size": 1000,
      "url": "https://tienda.mercadona.es/product/4740/aceite-oliva-virgen-extra-hacendado-botella",
-     "thumb": "https://prod-mercadona.imgix.net/images/a5648e373920a10023a7ab6304eb0dc0.jpg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/e29da3cf3dee4106afc90a874115b8c9.jpg?fit=crop&h=300&w=300",
      "category": "Aceite, vinagre y sal > Aceite de oliva"
     },
     {
@@ -2329,7 +2329,7 @@
    "price": 1.85,
    "size": 65,
    "url": "https://tienda.mercadona.es/product/67693/molinillo-pimienta-negra-hacendado-bote",
-   "thumb": "https://prod-mercadona.imgix.net/images/ff80991c845784c85981a779586661c9.jpg?fit=crop&h=300&w=300",
+   "thumb": "https://prod-mercadona.imgix.net/images/b3a979b52a4df0830b767dbd63fb011b.jpg?fit=crop&h=300&w=300",
    "category": "Especias > Pimienta",
    "alternatives": [
     {
