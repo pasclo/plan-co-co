@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:59:35.596Z",
+ "updatedAt": "2026-12-28T14:17:43.027Z",
  "postalCode": "08024",
  "warehouse": "bcn1",
  "products": {
@@ -18,7 +18,7 @@
      "price": 4.2,
      "size": 3000,
      "url": "https://tienda.mercadona.es/product/69166/patatas-malla",
-     "thumb": "https://prod-mercadona.imgix.net/images/9a13af8fac3aa3f71d6b8098d7e9b176.jpeg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/679adc4e634ea3f763e0c632af05af6b.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Patata"
     },
     {
@@ -45,7 +45,7 @@
      "price": 4.3,
      "size": 5000,
      "url": "https://tienda.mercadona.es/product/69099/patatas-malla",
-     "thumb": "https://prod-mercadona.imgix.net/images/a66b8d4177a91f7f219903267291e071.jpeg?fit=crop&h=300&w=300",
+     "thumb": "https://prod-mercadona.imgix.net/images/d0ad1247ea991093f2278b65a95dec72.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Patata"
     },
     {
@@ -156,19 +156,10 @@
     {
      "id": "69487",
      "name": "Rama de Tomates · Granel",
-     "price": 1.72,
-     "size": 660,
+     "price": 1.87,
+     "size": 720,
      "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel",
      "thumb": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300",
-     "category": "Verdura > Tomate"
-    },
-    {
-     "id": "69444",
-     "name": "Tomate rosa · Pieza",
-     "price": 1.87,
-     "size": 550,
-     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
-     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
     },
     {
@@ -178,6 +169,15 @@
      "size": 500,
      "url": "https://tienda.mercadona.es/product/69990/tomates-cherry-bandeja",
      "thumb": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpg?fit=crop&h=300&w=300",
+     "category": "Verdura > Tomate"
+    },
+    {
+     "id": "69444",
+     "name": "Tomate rosa · Pieza",
+     "price": 1.22,
+     "size": 490,
+     "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza",
+     "thumb": "https://prod-mercadona.imgix.net/images/0a29af1acbea6e28de6911bc2253b876.jpg?fit=crop&h=300&w=300",
      "category": "Verdura > Tomate"
     },
     {
@@ -204,8 +204,8 @@
   "pimiento_rojo": {
    "id": "69310",
    "name": "Pimiento rojo · Pieza",
-   "price": 1.02,
-   "size": 350,
+   "price": 0.99,
+   "size": 340,
    "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/6a280610f9bfadf9b78b2197c21acfae.jpeg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -214,8 +214,8 @@
   "pimiento_verde": {
    "id": "69320",
    "name": "Pimiento verde freír · Pieza",
-   "price": 0.35,
-   "size": 140,
+   "price": 0.4,
+   "size": 160,
    "url": "https://tienda.mercadona.es/product/69320/pimiento-verde-freir-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/ace6cddb107859b9d019cdd773ffda00.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Calabacín y pimiento",
@@ -367,8 +367,8 @@
   "brocoli": {
    "id": "69580",
    "name": "Brócoli · Pieza",
-   "price": 1.27,
-   "size": 470,
+   "price": 1.16,
+   "size": 430,
    "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/2ef72b37fe1021e9ff4ea8f46f9204f8.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -417,7 +417,7 @@
   "aguacate": {
    "id": "3830",
    "name": "Aguacate · Pieza",
-   "price": 1.12,
+   "price": 1.18,
    "size": 1,
    "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/b1dee7e254871996d81c69a656fa4304.jpg?fit=crop&h=300&w=300",
@@ -446,20 +446,11 @@
     {
      "id": "3210",
      "name": "Limón · Pieza",
-     "price": 0.5,
+     "price": 0.48,
      "size": 1,
      "url": "https://tienda.mercadona.es/product/3210/limon-pieza",
      "thumb": "https://prod-mercadona.imgix.net/images/dde3a9f03e3b8abc1ebf690a29c9631d.jpg?fit=crop&h=300&w=300",
      "category": "Fruta > Cítricos"
-    },
-    {
-     "id": "3172",
-     "name": "Pera Limonera · Pieza",
-     "price": 0.5,
-     "size": 1,
-     "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
-     "thumb": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300",
-     "category": "Fruta > Manzana y pera"
     }
    ]
   },
@@ -486,8 +477,8 @@
   "berenjena": {
    "id": "69326",
    "name": "Berenjena · Pieza",
-   "price": 0.86,
-   "size": 390,
+   "price": 0.77,
+   "size": 350,
    "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza",
    "thumb": "https://prod-mercadona.imgix.net/images/cbd784174d4dfee4fedee9f32d3ad0ab.jpg?fit=crop&h=300&w=300",
    "category": "Verdura > Otras verduras y hortalizas",
@@ -766,15 +757,6 @@
      "category": "Pescado congelado > Pescado rebozado congelado"
     },
     {
-     "id": "60954",
-     "name": "Croquetas de merluza Hacendado ultracongelados · Paquete",
-     "price": 2.3,
-     "size": 350,
-     "url": "https://tienda.mercadona.es/product/60954/croquetas-merluza-hacendado-ultracongelados-paquete",
-     "thumb": "https://prod-mercadona.imgix.net/images/56dee60d51ff1446c840d33ef4f2075c.jpeg?fit=crop&h=300&w=300",
-     "category": "Pescado congelado > Pescado rebozado congelado"
-    },
-    {
      "id": "87241",
      "name": "Merluza del Cabo abierta en libro · Bandeja",
      "price": 15.93,
@@ -800,6 +782,15 @@
      "url": "https://tienda.mercadona.es/product/63101/filetes-merluza-huevo-hacendado-ultracongelados-paquete",
      "thumb": "https://prod-mercadona.imgix.net/images/34684f718bc72de972db7881cc030abd.jpg?fit=crop&h=300&w=300",
      "category": "Pescado congelado > Pescado rebozado congelado"
+    },
+    {
+     "id": "87225",
+     "name": "Rodajas de merluza del Cabo descongelada · Bandeja",
+     "price": 4.67,
+     "size": 260,
+     "url": "https://tienda.mercadona.es/product/87225/rodajas-merluza-cabo-descongelada-con-agua-anadida-bandeja",
+     "thumb": "https://prod-mercadona.imgix.net/images/4f2d9ca38547f02fa8bb53a2d78cfa7e.jpeg?fit=crop&h=300&w=300",
+     "category": "Pescado fresco > Merluza"
     }
    ]
   },
@@ -2155,7 +2146,7 @@
     {
      "id": "7024",
      "name": "Caldo de pollo casero Gallina Blanca · Brik",
-     "price": 1.9,
+     "price": 2.3,
      "size": 1000,
      "url": "https://tienda.mercadona.es/product/7024/caldo-pollo-casero-gallina-blanca-brick",
      "thumb": "https://prod-mercadona.imgix.net/images/fe86551e6df09f72b72bcc5c0e68c5d1.jpeg?fit=crop&h=300&w=300",
